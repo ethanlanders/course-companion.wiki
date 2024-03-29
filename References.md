@@ -1,3 +1,5 @@
+Authors: Jonathan Kastelan
+
 Accessibility and accommodations. Educause.edu. (n.d.). https://www.educause.edu/ecar/research-publications/student-technology-report-supporting-the-whole-student/2020/accessibility-and-accommodations#c249f21d902144d8832782bcd1b5ed5f
 
 Burgstahler, S., & Russo-Gleicher, R. J. (2015). Applying universal design to address the needs of postsecondary students on the autism spectrum. Journal of Postsecondary Education and Disability https://files.eric.ed.gov/fulltext/EJ1074670.pdf
