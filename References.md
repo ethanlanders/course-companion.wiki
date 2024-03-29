@@ -1,4 +1,4 @@
-Authors: Jonathan Kastelan
+**Authors:** Jonathan Kastelan
 
 Accessibility and accommodations. Educause.edu. (n.d.). https://www.educause.edu/ecar/research-publications/student-technology-report-supporting-the-whole-student/2020/accessibility-and-accommodations#c249f21d902144d8832782bcd1b5ed5f
 
