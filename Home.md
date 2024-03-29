@@ -1,8 +1,6 @@
-Welcome to the TeamGoldCS411W wiki!
+**Authors:** Alexji Gaston, Ethan Landers
 
-**Authors:** Alexji Gaston
+Welcome to the TeamGoldCS411W GitHub Wiki.
 
 # Course Companion
-In the demanding realm of education, educators face challenges in trying to meet every student's need. 
-
-[Table of Contents](https://github.com/ethanlanders/TeamGoldCS411W/wiki/Table-of-Contents)
+Educators often face challenges in meeting the individual needs of students. Due to no fault of their own, they may lack awareness of how course materials could be inaccessible to some students, and they may struggle to make necessary improvements to enhance accessibility.
