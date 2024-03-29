@@ -1,3 +1,6 @@
+
+**Authors:** Andrew Ruetzel
+
 [Home](https://github.com/ethanlanders/TeamGoldCS411W/wiki)
 
 [Glossary & Definitions](https://github.com/ethanlanders/TeamGoldCS411W/wiki/Glossary-&-Definitions)
