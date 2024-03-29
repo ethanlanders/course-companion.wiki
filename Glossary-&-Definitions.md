@@ -1,3 +1,2 @@
-References
 
-**Authors
+**Authors:** Alexji Gaston
