@@ -1,5 +1,5 @@
 
-**Authors:** Andrew Ruetzel
+**Authors:** Andrew Ruetzel, Alexji Gaston
 
 [Home](https://github.com/ethanlanders/TeamGoldCS411W/wiki)
 
@@ -9,7 +9,7 @@
 
 [Process](https://github.com/ethanlanders/TeamGoldCS411W/wiki/Process)
 
-[Refrences](https://github.com/ethanlanders/TeamGoldCS411W/wiki/References)
+[References](https://github.com/ethanlanders/TeamGoldCS411W/wiki/References)
 
 [Tasks](https://github.com/ethanlanders/TeamGoldCS411W/wiki/Tasks)
 
