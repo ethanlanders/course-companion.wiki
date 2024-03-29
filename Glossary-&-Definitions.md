@@ -1,6 +1,8 @@
 
 **Authors:** Alexji Gaston
 
+# Glossary and Definitions
+
 **Course Material**: All class components that educators create, including readings, discussions, quizzes, tests, and assignments
 
 **Accessibility**: Removing barriers so all students can fully engage in academics
