@@ -1,5 +1,5 @@
 
-**Authors:** Andrew Ruetzel, Alexji Gaston
+**Authors:** Andrew Ruetzel, Alexji Gaston, Zachery Elledge
 
 [Home](https://github.com/ethanlanders/TeamGoldCS411W/wiki)
 
