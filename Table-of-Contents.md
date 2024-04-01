@@ -7,8 +7,6 @@
 
 [Report Interface](https://github.com/ethanlanders/TeamGoldCS411W/wiki/2.-Report-Interface)
 
-[Save Interface](https://github.com/ethanlanders/TeamGoldCS411W/wiki/3.-Save-Interface)
-
 [Glossary & Definitions](https://github.com/ethanlanders/TeamGoldCS411W/wiki/Glossary-&-Definitions)
 
 [References](https://github.com/ethanlanders/TeamGoldCS411W/wiki/References)
