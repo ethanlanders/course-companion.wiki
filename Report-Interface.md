@@ -1,4 +1,9 @@
-**Authors:** Zachery Elledge
+**Authors:** Zachery Elledge, Ethan Landers
 
-#Report Interface
+# Interface
 ![image](https://github.com/ethanlanders/TeamGoldCS411W/assets/95107149/a39544b8-7b8c-42ba-bbf3-5feca4d11807)
+
+# Task
+
+
+# Process
