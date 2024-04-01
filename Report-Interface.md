@@ -5,5 +5,7 @@
 
 # Task
 1. View the generated report.
+2. Select and Analyze Files.
+3. Save Report.
 
 # Process
