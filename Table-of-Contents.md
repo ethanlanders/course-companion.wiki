@@ -9,6 +9,8 @@
 
 [Interface](https://github.com/ethanlanders/TeamGoldCS411W/wiki/Interface)
 
+[Report Interface](https://github.com/ethanlanders/TeamGoldCS411W/wiki/Report-Interface)
+
 [Process](https://github.com/ethanlanders/TeamGoldCS411W/wiki/Process)
 
 [Tasks](https://github.com/ethanlanders/TeamGoldCS411W/wiki/Tasks)
