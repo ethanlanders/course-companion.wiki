@@ -1,1 +1,0 @@
-**Authors:** Zachery Elledge
