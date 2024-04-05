@@ -1,5 +1,5 @@
 
-**Authors:** Alexji Gaston
+**Authors:** Alexji Gaston, Ethan Landers
 
 # Glossary and Definitions
 
@@ -9,6 +9,8 @@
 
 **ADA**: The Americans with Disabilities Act
 
-**Technical Training**:  Ensuring that educators are proficient in utilizing educational technologies like Canvas, adopting course material to an online format, and addressing technical barriers that affect accessibility
+**Technical Training**: Ensuring that educators are proficient in utilizing educational technologies like Canvas, adopting course material to an online format, and addressing technical barriers that affect accessibility
 
-**Pedagogical Training**:  Ensuring that educators understand diverse learning styles, effective communication, and implementing access-centered teaching strategies such as Universal Design for Learning principles
+**Pedagogical Training**: Ensuring that educators understand diverse learning styles, effective communication, and implementing access-centered teaching strategies such as Universal Design for Learning principles
+
+**Suggestion**: A recommendation to improve a specific aspect of input course material to increase accessibility for students
