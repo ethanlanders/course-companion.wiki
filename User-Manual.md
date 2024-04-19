@@ -1,4 +1,4 @@
-**Authors**: Zachery Elledge, Ethan Landers, Alexji Gaston, Ivy Garrenton, Andrew Ruetzel, Vladislav Voscanean
+**Authors**: Zachery Elledge, Ethan Landers, Alexji Gaston, Ivy Garrenton, Andrew Ruetzel, Vladislav Voscanean, Jonathan Kastelan
 
 # Install Necessary Packages
 PyQt5 and Panndoc must be installed on the system to run Course Companion.
