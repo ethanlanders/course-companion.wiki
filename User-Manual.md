@@ -1,3 +1,22 @@
+# Install necessary Packages
+PyQt5 and Panndoc must be installed on the system to run Course Companion.
+
+##PyQt5
+To check if PyQt5 is installed run:
+	pip show pyqt5
+If installed, something like:
+	Name: PyQt5
+	Version: 5.15.1
+Will be output. 
+
+If PyQt5 is not found, install using:
+	Pip install pyqt5
+**Authors**: Andrew Ruetzel
+
+##Panndoc
+Ensure that Pandoc is installed on the system.
+If Pandoc is not found, it can be installed using the instructions [here](https://pandoc.org/installing.html)
+
 # Start the Software
 **Authors**: Zachery Elledge, Ethan Landers, Alexji Gaston, Ivy Garrenton
 
@@ -11,6 +30,8 @@
 * Valid files must be one of the following file types: markdown (.md), text (.txt), Microsoft Word document (.docx) and Hypertext Markup Language (.html)
 3. View the analysis report to see how the document was analyzed. 
 * After analyzing at least one file, the software saves the report to a newly created repository. @Alexji
+
+4. A report will automatically be saved into the /repositories folder. To save a copy, click the “Save Report” button, and enter desired report name when prompted. 
 
 6. Pull up a new report before closing software! 
 * Click “Select and Analyze” again to bring up the file manager.
