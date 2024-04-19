@@ -1,6 +1,6 @@
 **Authors**: Zachery Elledge, Ethan Landers, Alexji Gaston, Ivy Garrenton, Andrew Ruetzel, Vladislav Voscanean
 
-# Install necessary Packages
+# Install Necessary Packages
 PyQt5 and Panndoc must be installed on the system to run Course Companion.
 
 1.) PyQt5
@@ -25,8 +25,7 @@ If PyQt5 is not found, install using:
 Ensure that Pandoc is installed on the system.
 If Pandoc is not found, it can be installed using the instructions [here](https://pandoc.org/installing.html)
 
-# Start the Software
-
+# Run Software
 
 1. To start the software, bring up the command line or a terminal. Navigate to the Course Companion directory and then input the following command: 
 
