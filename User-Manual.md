@@ -1,3 +1,5 @@
+**Authors**: Zachery Elledge, Ethan Landers, Alexji Gaston, Ivy Garrenton, Andrew Ruetzel, Vladislav Voscanean
+
 # Install necessary Packages
 PyQt5 and Panndoc must be installed on the system to run Course Companion.
 
@@ -24,14 +26,13 @@ Ensure that Pandoc is installed on the system.
 If Pandoc is not found, it can be installed using the instructions [here](https://pandoc.org/installing.html)
 
 # Start the Software
-**Authors**: Zachery Elledge, Ethan Landers, Alexji Gaston, Ivy Garrenton, Andrew Ruetzel
+
 
 1. To start the software, bring up the command line or a terminal. Navigate to the Course Companion directory and then input the following command: 
 
 * For Windows10 “py main.py”. 
 ![image](https://github.com/ethanlanders/TeamGoldCS411W/assets/95107149/b91fd657-9007-42ab-89c8-fa894e89d57c)
 * For MacOS/Linux use “python main.py”
-
 
 2. Click “Select and Analyze” button 
 * A file manager window will appear. Select a file you wish to analyze
@@ -41,12 +42,9 @@ If Pandoc is not found, it can be installed using the instructions [here](https:
 
 4. A report will automatically be saved into the /repositories folder. To save a copy, click the “Save Report” button, and enter desired report name when prompted. 
 
-5. View archives of previous documents that were scanned (“View Report History” button)
+5. View archives of previous documents that were scanned via the “View Report History” button.
 
-Vlad
-
-
-6. Pull up a new report before closing software! 
+6. Pull up a new report before closing the software:
 * Click “Select and Analyze” again to bring up the file manager.
 * Select the file to open
 * View the analysis report
