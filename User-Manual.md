@@ -18,7 +18,7 @@ If PyQt5 is not found, install using:
 
 	Pip install pyqt5
 
-2.) Panndoc
+2.) Pandoc
 
 Ensure that Pandoc is installed on the system.
 If Pandoc is not found, it can be installed using the instructions [here](https://pandoc.org/installing.html)
