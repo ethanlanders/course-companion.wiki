@@ -39,6 +39,11 @@ If Pandoc is not found, it can be installed using the instructions [here](https:
 
 4. A report will automatically be saved into the /repositories folder. To save a copy, click the “Save Report” button, and enter desired report name when prompted. 
 
+5. View archives of previous documents that were scanned (“View Report History” button)
+
+Vlad
+
+
 6. Pull up a new report before closing software! 
 * Click “Select and Analyze” again to bring up the file manager.
 * Select the file to open
