@@ -18,7 +18,7 @@ If PyQt5 is not found, install using:
 
 	Pip install pyqt5
 
-2.) Pandoc
+2.) Panndoc
 
 Ensure that Pandoc is installed on the system.
 If Pandoc is not found, it can be installed using the instructions [here](https://pandoc.org/installing.html)
@@ -27,7 +27,9 @@ If Pandoc is not found, it can be installed using the instructions [here](https:
 **Authors**: Zachery Elledge, Ethan Landers, Alexji Gaston, Ivy Garrenton, Andrew Ruetzel
 
 1. To start the software, bring up the command line or a terminal. Navigate to the Course Companion directory and then input the following command: 
+
 * For Windows10 “py main.py”. 
+![image](https://github.com/ethanlanders/TeamGoldCS411W/assets/95107149/b91fd657-9007-42ab-89c8-fa894e89d57c)
 * For MacOS/Linux use “python main.py”
 
 
