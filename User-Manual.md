@@ -34,14 +34,20 @@ If Pandoc is not found, it can be installed using the instructions [here](https:
 * For MacOS/Linux use “python main.py”
 
 2. Click “Select and Analyze” button 
+
+![select_and_analyze](https://github.com/ethanlanders/TeamGoldCS411W/assets/104356751/878942ad-cc98-4c0c-9d33-0f092d71d9fb)
 * A file manager window will appear. Select a file you wish to analyze
 * Valid files must be one of the following file types: markdown (.md), text (.txt), Microsoft Word document (.docx) and Hypertext Markup Language (.html)
+
 3. View the analysis report to see how the document was analyzed. 
 * After analyzing at least one file, the software saves the report to a newly created repository. @Alexji
 
 4. A report will automatically be saved into the /repositories folder. To save a copy, click the “Save Report” button, and enter desired report name when prompted. 
 
 5. View archives of previous documents that were scanned via the “View Report History” button.
+
+![view_report_history](https://github.com/ethanlanders/TeamGoldCS411W/assets/104356751/953a64ef-6774-4667-a1f2-aaaaa8e6030b)
+
 
 6. Pull up a new report before closing the software:
 * Click “Select and Analyze” again to bring up the file manager.
