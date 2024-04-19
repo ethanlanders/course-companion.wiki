@@ -1,7 +1,7 @@
 # Install necessary Packages
 PyQt5 and Panndoc must be installed on the system to run Course Companion.
 
-##PyQt5
+1.) PyQt5
 To check if PyQt5 is installed run:
 	pip show pyqt5
 If installed, something like:
@@ -13,7 +13,7 @@ If PyQt5 is not found, install using:
 	Pip install pyqt5
 **Authors**: Andrew Ruetzel
 
-##Panndoc
+2.) Panndoc
 Ensure that Pandoc is installed on the system.
 If Pandoc is not found, it can be installed using the instructions [here](https://pandoc.org/installing.html)
 
