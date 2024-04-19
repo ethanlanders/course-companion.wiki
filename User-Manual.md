@@ -3,14 +3,18 @@ PyQt5 and Panndoc must be installed on the system to run Course Companion.
 
 1.) PyQt5
 To check if PyQt5 is installed run:
+
 	pip show pyqt5
 
 If installed, a version report beginning with:
+
 	Name: PyQt5
 	Version: 5.15.1
+
 Will be output. 
 
 If PyQt5 is not found, install using:
+
 	Pip install pyqt5
 
 2.) Panndoc
