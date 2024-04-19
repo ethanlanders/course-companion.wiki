@@ -1,5 +1,5 @@
 # Start the Software
-**Authors**: Zachery Elledge, Ethan Landers
+**Authors**: Zachery Elledge, Ethan Landers, Alexji Gaston
 
 1. To start the software, bring up the command line or a terminal. Navigate to the Course Companion directory and then input the following command: 
 * For Windows10 “py main.py”. 
